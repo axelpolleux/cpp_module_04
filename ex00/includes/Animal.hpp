@@ -1,14 +1,12 @@
-//
-// Created by apolleux on 12/14/26.
-//
-
-#ifndef CPP_MODULE_04_ANIMAL_HPP
-#define CPP_MODULE_04_ANIMAL_HPP
-
+#pragma once
 
 class Animal
 {
+protected:
+	std::string	type;
+public:
+	Animal();
+	Animal(const Animal &other);
+	Animal &operator=(const Animal &other);
+	~Animal();
 };
-
-
-#endif //CPP_MODULE_04_ANIMAL_HPP
