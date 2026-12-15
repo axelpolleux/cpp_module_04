@@ -1,5 +1,31 @@
-//
-// Created by apolleux on 12/14/26.
-//
+#include "Dog.hpp"
+#include <iostream>
 
-#include "../includes/Dog.hpp"
+void Dog::makeSound() const
+{
+	std::cout << "Woof ૮₍ 𝁽ܫ𝁽 ₎ა" << std::endl;
+}
+
+Dog::Dog()
+{
+	this->type = "Dog";
+}
+
+// rule of three
+Dog::Dog(const Dog& other)
+{
+	*this = other;
+}
+
+Dog& Dog::operator=(const Dog& other)
+{
+	if (this != &other)
+	{
+		this->type = other.type;
+	}
+	return *this;
+}
+
+Dog::~Dog()
+{
+}

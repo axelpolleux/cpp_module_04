@@ -1,14 +1,14 @@
-//
-// Created by apolleux on 12/14/26.
-//
+#pragma once
+#include "Animal.hpp"
 
-#ifndef CPP_MODULE_04_DOG_HPP
-#define CPP_MODULE_04_DOG_HPP
-
-
-class Dog
+class Dog: public Animal
 {
+public:
+	void	makeSound() const;
+
+	// rule of three
+	Dog();
+	Dog(const Dog &other);
+	Dog &operator=(const Dog &other);
+	~Dog();
 };
-
-
-#endif //CPP_MODULE_04_DOG_HPP
