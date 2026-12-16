@@ -1,4 +1,5 @@
 #include "Dog.hpp"
+#include "Brain.hpp"
 #include <iostream>
 
 void Dog::makeSound() const

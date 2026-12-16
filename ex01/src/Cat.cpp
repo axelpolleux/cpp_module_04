@@ -1,4 +1,5 @@
 #include "Cat.hpp"
+#include "Brain.hpp"
 #include <iostream>
 
 void Cat::makeSound() const
