@@ -1,6 +1,9 @@
 #include "Animal.hpp"
 #include "Dog.hpp"
 #include "Cat.hpp"
+#include "WrongAnimal.hpp"
+#include "WrongDog.hpp"
+#include "WrongCat.hpp"
 #include <iostream>
 
 int	main(void)
@@ -21,12 +24,6 @@ int	main(void)
 	delete j;
 	delete i;
 
-	return 0;
-
-#include "WrongAnimal.hpp"
-#include "WrongDog.hpp"
-#include "WrongCat.hpp"
-
 	// wrong animals
 	std::cout << "___________Wrong part___________" << std::endl;
 	const WrongAnimal* wrong_meta = new WrongAnimal();
@@ -37,12 +34,12 @@ int	main(void)
 	std::cout << l->getType() << "" << std::endl;
 
 	wrong_meta->makeSound();
-	j->makeSound();
-	i->makeSound();
+	k->makeSound();
+	l->makeSound();
 
 	delete wrong_meta;
-	delete j;
-	delete i;
+	delete k;
+	delete l;
 
 	return 0;
 }
