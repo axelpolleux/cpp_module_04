@@ -3,6 +3,8 @@
 
 class Cat: public Animal
 {
+private:
+	Brain*	brain_;
 public:
 	void	makeSound() const;
 

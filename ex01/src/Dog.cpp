@@ -9,6 +9,7 @@ void Dog::makeSound() const
 Dog::Dog()
 {
 	this->type = "Dog";
+	this->brain_ = new Brain();
 }
 
 // rule of three
@@ -28,4 +29,5 @@ Dog& Dog::operator=(const Dog& other)
 
 Dog::~Dog()
 {
+	delete[] this->brain_;
 }
