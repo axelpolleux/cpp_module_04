@@ -5,7 +5,7 @@
 class Dog: public Animal
 {
 private:
-	Brain*	brain_;
+	Brain*	_brain;
 public:
 	void	makeSound() const;
 

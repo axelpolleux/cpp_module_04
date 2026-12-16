@@ -10,7 +10,7 @@ void Cat::makeSound() const
 Cat::Cat()
 {
 	this->type = "Cat";
-	this->brain_ = new Brain();
+	this->_brain = new Brain();
 }
 
 // rule of three
@@ -30,5 +30,5 @@ Cat& Cat::operator=(const Cat& other)
 
 Cat::~Cat()
 {
-	delete[] this->brain_;
+	delete this->_brain;
 }
