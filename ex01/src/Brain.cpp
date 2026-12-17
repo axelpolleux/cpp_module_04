@@ -1,6 +1,7 @@
 #include "Brain.hpp"
+#include <string>
 
-std::string Brain::get_idea(int index)
+std::string Brain::get_idea(int index) const
 {
 	return this->ideas[index];
 }
