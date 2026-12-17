@@ -14,17 +14,19 @@ Dog::Dog()
 }
 
 // rule of three
-Dog::Dog(const Dog& other)
-{
-	*this = other;
-}
+Dog::Dog(const Dog& other) : Animal(other), _brain(new Brain(*other._brain))
+{}
 
 Dog& Dog::operator=(const Dog& other)
 {
 	if (this != &other)
 	{
 		this->type = other.type;
-		this->_brain = other._brain;
+		for (int i = 0; i < 100; i++)
+		{
+			std::string	other_idea = other._brain->get_idea(i);
+			this->_brain->set_idea(i, other_idea);
+		}
 	}
 	return *this;
 }
