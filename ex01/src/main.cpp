@@ -5,21 +5,18 @@
 
 int	main(void)
 {
-	std::cout << "___________Normal part___________" << std::endl;
-	const Animal* meta = new Animal();
-	const Animal* j = new Dog();
-	const Animal* i = new Cat();
+	int	len = 101;
 
-	std::cout << j->getType() << "" << std::endl;
-	std::cout << i->getType() << "" << std::endl;
+	Animal *array_animals[len];
+	for (int i = 0; i < len; i++)
+	{
+		if (i < (len / 2))
+			array_animals[i] = new Dog();
+		else
+			array_animals[i] = new Cat();
+	}
 
-	meta->makeSound();
-	j->makeSound();
-	i->makeSound();
-
-	delete meta;
-	delete j;
-	delete i;
-
+	for (int i = 0; i < len; i++)
+		delete array_animals[i];
 	return 0;
 }
