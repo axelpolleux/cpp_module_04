@@ -5,18 +5,20 @@
 
 int	main(void)
 {
-	int	len = 101;
+	// const Animal* meta = new Animal();
+	const Animal* j = new Dog();
+	const Animal* i = new Cat();
 
-	Animal *array_animals[len];
-	for (int i = 0; i < len; i++)
-	{
-		if (i < (len / 2))
-			array_animals[i] = new Dog();
-		else
-			array_animals[i] = new Cat();
-	}
+	std::cout << j->getType() << "" << std::endl;
+	std::cout << i->getType() << "" << std::endl;
 
-	for (int i = 0; i < len; i++)
-		delete array_animals[i];
+	// meta->makeSound();
+	j->makeSound();
+	i->makeSound();
+
+	// delete meta;
+	delete j;
+	delete i;
+
 	return 0;
 }
