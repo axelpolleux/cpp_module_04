@@ -24,6 +24,7 @@ Cat& Cat::operator=(const Cat& other)
 	if (this != &other)
 	{
 		this->type = other.type;
+		this->_brain = other._brain;
 	}
 	return *this;
 }
