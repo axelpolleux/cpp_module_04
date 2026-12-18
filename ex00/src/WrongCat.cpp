@@ -9,6 +9,7 @@ void WrongCat::makeSound() const
 WrongCat::WrongCat()
 {
 	this->type = "WrongCat";
+	std::cout << "WrongCat constructor called" << std::endl;
 }
 
 // rule of three
@@ -28,5 +29,5 @@ WrongCat& WrongCat::operator=(const WrongCat& other)
 
 WrongCat::~WrongCat()
 {
-
+	std::cout << "WrongCat destructor called" << std::endl;
 }

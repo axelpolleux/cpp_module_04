@@ -9,6 +9,7 @@ void Cat::makeSound() const
 Cat::Cat()
 {
 	this->type = "Cat";
+	std::cout << "Cat constructor called" << std::endl;
 }
 
 // rule of three
@@ -28,5 +29,5 @@ Cat& Cat::operator=(const Cat& other)
 
 Cat::~Cat()
 {
-
+	std::cout << "Cat destructor called" << std::endl;
 }

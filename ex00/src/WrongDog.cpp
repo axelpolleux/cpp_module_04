@@ -9,6 +9,7 @@ void WrongDog::makeSound() const
 WrongDog::WrongDog()
 {
 	this->type = "WrongDog";
+	std::cout << "WrongDog constructor called" << std::endl;
 }
 
 // rule of three
@@ -28,4 +29,5 @@ WrongDog& WrongDog::operator=(const WrongDog& other)
 
 WrongDog::~WrongDog()
 {
+	std::cout << "WrongDog destructor called" << std::endl;
 }

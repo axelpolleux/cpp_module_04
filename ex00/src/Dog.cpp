@@ -9,6 +9,7 @@ void Dog::makeSound() const
 Dog::Dog()
 {
 	this->type = "Dog";
+	std::cout << "Dog constructor called" << std::endl;
 }
 
 // rule of three
@@ -28,4 +29,5 @@ Dog& Dog::operator=(const Dog& other)
 
 Dog::~Dog()
 {
+	std::cout << "Dog destructor called" << std::endl;
 }

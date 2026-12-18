@@ -1,5 +1,6 @@
 #include "Brain.hpp"
 #include <string>
+#include <iostream>
 
 std::string Brain::get_idea(int index) const
 {
@@ -12,7 +13,9 @@ void	Brain::set_idea(int index, std::string input_idea)
 }
 
 Brain::Brain()
-{}
+{
+	std::cout << "Brain constructor called" << std::endl;
+}
 
 Brain::Brain(const Brain& other)
 {
@@ -30,4 +33,6 @@ Brain& Brain::operator=(const Brain& other)
 }
 
 Brain::~Brain()
-{}
+{
+	std::cout << "Brain destructor called" << std::endl;
+}

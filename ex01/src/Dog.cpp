@@ -10,6 +10,7 @@ void Dog::makeSound() const
 Dog::Dog()
 {
 	this->type = "Dog";
+	std::cout << "Dog constructor called" << std::endl;
 	this->_brain = new Brain();
 }
 
@@ -33,5 +34,6 @@ Dog& Dog::operator=(const Dog& other)
 
 Dog::~Dog()
 {
+	std::cout << "Dog destructor called" << std::endl;
 	delete this->_brain;
 }

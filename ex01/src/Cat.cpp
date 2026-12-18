@@ -10,6 +10,7 @@ void Cat::makeSound() const
 Cat::Cat()
 {
 	this->type = "Cat";
+	std::cout << "Cat constructor called" << std::endl;
 	this->_brain = new Brain();
 }
 
@@ -33,5 +34,6 @@ Cat& Cat::operator=(const Cat& other)
 
 Cat::~Cat()
 {
+	std::cout << "Cat destructor called" << std::endl;
 	delete this->_brain;
 }

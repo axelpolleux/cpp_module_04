@@ -13,8 +13,11 @@ void WrongAnimal::makeSound() const
 }
 
 // rule of three
-WrongAnimal::WrongAnimal(): type("Nothing")
-{}
+WrongAnimal::WrongAnimal()
+{
+	this->type = "WrongAnimal";
+	std::cout << "WrongAnimal constructor called" << std::endl;
+}
 
 WrongAnimal::WrongAnimal(const WrongAnimal& other)
 {
@@ -31,4 +34,6 @@ WrongAnimal& WrongAnimal::operator=(const WrongAnimal& other)
 }
 
 WrongAnimal::~WrongAnimal()
-{}
+{
+	std::cout << "WrongAnimal destructor called" << std::endl;
+}
