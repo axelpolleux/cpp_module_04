@@ -14,7 +14,7 @@ Dog::Dog()
 	this->_brain = new Brain();
 }
 
-// rule of three
+
 Dog::Dog(const Dog& other) : Animal(other), _brain(new Brain(*other._brain))
 {}
 

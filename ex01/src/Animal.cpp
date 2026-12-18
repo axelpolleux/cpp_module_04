@@ -12,7 +12,7 @@ void Animal::makeSound() const
 	std::cout << "What am I supposed to sound like ?" << std::endl;
 }
 
-// rule of three
+
 Animal::Animal()
 {
 	this->type = "Animal";

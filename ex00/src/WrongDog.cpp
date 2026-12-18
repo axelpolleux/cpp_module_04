@@ -12,7 +12,6 @@ WrongDog::WrongDog()
 	std::cout << "WrongDog constructor called" << std::endl;
 }
 
-// rule of three
 WrongDog::WrongDog(const WrongDog& other)
 {
 	*this = other;

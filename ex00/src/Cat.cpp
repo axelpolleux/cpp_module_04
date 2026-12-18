@@ -12,7 +12,6 @@ Cat::Cat()
 	std::cout << "Cat constructor called" << std::endl;
 }
 
-// rule of three
 Cat::Cat(const Cat& other)
 {
 	*this = other;

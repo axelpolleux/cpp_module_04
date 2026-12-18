@@ -12,7 +12,6 @@ WrongCat::WrongCat()
 	std::cout << "WrongCat constructor called" << std::endl;
 }
 
-// rule of three
 WrongCat::WrongCat(const WrongCat& other)
 {
 	*this = other;

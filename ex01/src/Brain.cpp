@@ -12,7 +12,7 @@ void	Brain::set_idea(int index, std::string input_idea)
 	this->ideas[index] = input_idea;
 }
 
-// rule of three
+
 Brain::Brain()
 {
 	std::cout << "Brain constructor called" << std::endl;

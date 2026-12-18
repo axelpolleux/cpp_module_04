@@ -9,7 +9,7 @@ public:
 	std::string	getType() const;
 	virtual void makeSound() const;
 
-	// rule of three
+
 	Animal();
 	Animal(const Animal &other);
 	Animal &operator=(const Animal &other);

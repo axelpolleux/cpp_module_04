@@ -12,7 +12,6 @@ Dog::Dog()
 	std::cout << "Dog constructor called" << std::endl;
 }
 
-// rule of three
 Dog::Dog(const Dog& other)
 {
 	*this = other;
