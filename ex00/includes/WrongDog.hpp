@@ -10,5 +10,5 @@ public:
 	WrongDog();
 	WrongDog(const WrongDog &other);
 	WrongDog &operator=(const WrongDog &other);
-	~WrongDog();
+	virtual ~WrongDog();
 };
